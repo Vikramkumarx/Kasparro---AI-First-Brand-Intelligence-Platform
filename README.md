@@ -3,7 +3,7 @@
 **Kasparro** is a modern frontend application designed to visualize "AI-First SEO" — helping brands understand how they appear in Large Language Models like ChatGPT, Gemini, and Perplexity.
 
 🌐 **Live Demo:** [https://kasparro-final-all-fixed-with-audit.vercel.app](https://kasparro-final-all-fixed-with-audit.vercel.app)  
-📁 **GitHub Repo:** [https://github.com/Vikramkumarx/kasparro-frontend](https://github.com/Vikramkumarx/kasparro-frontend)
+📁 **GitHub Repo:** [https://github.com/Vikramkumarx/Kasparro---AI-First-Brand-Intelligence-Platform](https://github.com/Vikramkumarx/Kasparro---AI-First-Brand-Intelligence-Platform)
 
 ---
 
